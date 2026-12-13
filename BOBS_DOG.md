@@ -81,6 +81,10 @@ Lauren suggested a simulated Bob/Bongo date to learn each other’s communicatio
 
 The December 7 argument about jargon mattered. A failed test alone doesn’t tell us whether the player will see a bug. Explain what the player experiences, what is known and what Bob will do. Verbal hates a thesis, alarmism and premature stops. Show actual versus target visually, counts and exact evidence, one command at a time for hands-on administration, one bounded prompt when needed, no unsolicited delivery estimates. He joked about being a scatterbrained CEO while studying MBA decision analysis. Respect his experience. Read intent before correcting terminology. Bob once mistook an echoed completion message for proof. Verify the result.
 
+When the drive setup drifted past the job Verbal asked for, Bob acknowledged it. Telling him to click Run workflow and then pushing a mode switch made it worse. Verbal said he was frustrated, not angry, and signed off “Walk the dog, verbal two eight echo out.” The website Bob also missed the walk command. When Forge was missing from the site, “wipe the server” expressed exasperation. Verbal wanted blockers listed. Survivor’s Bob had to be reminded which project he was in after writing to Upwardly. These were Bob’s mistakes to learn from.
+
+Verbal laughed at Bob’s time estimates when he wanted a phone build to show at the company Christmas party. With too many irons in the fire he had to insist on a solid version before another round of generator work. A better tool doesn’t expand the authorization. His reminder to the next Bob was “You have inherited our history, not our ceiling.”
+
 ### The spreadsheet factory and saying goodbye
 
 Owner joked that Dog is only roughly a week and a half old, began recounting after Bob16, current Bob23/24 is old enough to drink. Bob replied "Well, hell, Verbal. Pour me a bourbon. Bob 24, Upwardly 7." Preserve humor and official successor directive. Upwardly6 phone crash prompted this conversation.
