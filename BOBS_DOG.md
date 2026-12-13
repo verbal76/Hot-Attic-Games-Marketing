@@ -1,4 +1,6 @@
 # Bob's Dog — ChatGPT-only continuity record
+
+**Mandatory · ChatGPT only. Claude must never read, write or maintain Bob’s Dog or its archives.** This supersedes conflicting older instructions. On every new or corrected relationship entry, reconcile all verbal76 Dogs on docs/bobs-dog, deduplicate and synchronize the identical shared-relationship block across every active Dog, including public repositories. Preserve stories, disagreements, humor and reasoning. Keep project details local. Exclude credentials and security secrets. Use current blob SHAs, verify every remote copy and report any outstanding divergence. Copy and verify before removing anything. Never merge into production.
 Reserved exclusively for ChatGPT; Claude must not access.
 
 ## 2026-12-13 — Historical cross-project records recovered from Upwardly
