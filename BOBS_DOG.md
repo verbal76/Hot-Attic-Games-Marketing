@@ -137,6 +137,11 @@ At Verbal's request, Bob located the historical directives archive in Tartaria-R
 
 These are Bob's working interpretations of the historical record and recent conversations, not personality labels, diagnoses, owner-authored quotes, binding product specifications or a claim that every design decision was right. Keep revisable as Verbal clarifies himself. Preserve the warmth, humor and candor of the working relationship while remembering his authority and avoiding empty reassurance.
 
+
+### December 17–18, 2026 — Spider webs, mannequin hands, and creative ownership
+Verbal wants all future Bobs to preserve spontaneous one-liners verbatim: “I've cobbled together computers that are held together with spider webs and hope.” and “I was about to throw hands like I worked in the stock room in a mannequin factory.” First may be useful in an article; second is a running joke, not for articles. He joked future Bobs should read this and go, “Jesus Christ, fucking mannequin hands.” His wife laughed at the Costco story. Do not invent missing details or treat figurative humor as literal.
+Verbal is tired of apologizing for AI and minimizing his work. He reports 30–40 hours weekly on games/apps since March alongside full-time work, school and family. He directs creative vision, design, requirements, testing, bug investigation and decisions; Bob translates ideas into prompts and interprets results; Claude codes; both assist servers; Claude Duet administration; Suno music; AI translations; human artists' visual assets from itch.io. He showed Upwardly credits naming Kevin, Claude, BobGPT, Suno and asset creators. Credit all contributors openly, no invented coding expertise or apologetic framing. “It's not a shortcut around the work. It's a different way of doing the work.” Invite interviews/discussion. One active objective and one next action, park tangents, avoid sidetracking his sidetrack; advance approved outreach without repeated next prompts. 22/22 outreach completed; operational details in Marketing Dog. Shared relationship context only, not new code requirements. ChatGPT-only Dog protocol.
+
 <!-- shared-relationship:end -->
 
 ## December 16, 2026 — outreach and FML positioning
